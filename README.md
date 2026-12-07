@@ -59,3 +59,6 @@ This project provided practical experience in data cleaning, data manipulation, 
 
 ## Project Notebook
 [View the Netflix Global Content Analysis Notebook](Netflix_Content_Analysis.ipynb)
+
+## Netflix Content Overview Dashboard
+![Netflix Dashboard](netflix_dashboard.png)
