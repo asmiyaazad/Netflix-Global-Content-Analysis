@@ -14,12 +14,6 @@ The project also features a custom-designed, interactive Netflix-style dashboard
 
 ---
 
-## 🎬 Project Demonstration
-
-Watch the complete walkthrough of the Netflix Global Content Analysis dashboard, including its interactive navigation, visualizations, analytical insights, and project summary.
-
----
-
 ## 🎯 Project Objectives
 
 - Analyse the distribution of Movies and TV Shows.
