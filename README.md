@@ -103,37 +103,37 @@ The project includes a custom Netflix-inspired interactive analytics dashboard.
 
 ## 🖼️ Project Showcase
 
+## Project Showcase
+
 ### 1. Dashboard Overview
 
 The main dashboard presents the overall Netflix content analysis with KPI cards and navigation.
 
-![Dashboard Overview](screenshots/overview.png)
+![Dashboard Overview](screenshots/01-overview.png)
 
 ### 2. Data Visualizations
 
 A collection of 15 visualizations exploring Netflix content distribution, release trends, genres, countries, ratings, and more.
 
-![Data Visualizations](screenshots/charts.png)
+![Data Visualizations](screenshots/02-charts.png)
 
 ### 3. Descriptions and Key Insights
 
 Each visualization is supported by descriptions and analytical insights to make the findings easier to understand.
 
-![Descriptions and Key Insights](screenshots/insights.png)
+![Descriptions and Key Insights](screenshots/03-insights.png)
 
 ### 4. Tools and Technologies
 
 An overview of the tools and technologies used to develop the project.
 
-![Tools and Technologies](screenshots/tools.png)
+![Tools and Technologies](screenshots/04-tools.png)
 
 ### 5. Project Summary
 
 The final project summary highlighting the overall findings and outcomes of the analysis.
 
-![Project Summary](screenshots/summary.png)
-
----
+![Project Summary](screenshots/05-summary.png)
 
 ## 📓 Project Notebook
 
