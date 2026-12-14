@@ -251,6 +251,30 @@ body {
     gap: 28px;
 }
 
+/* NETFLIX RED SIDEBAR SCROLLBAR */
+.netflix-sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.netflix-sidebar::-webkit-scrollbar-track {
+    background: #100005;
+    border-radius: 10px;
+}
+
+.netflix-sidebar::-webkit-scrollbar-thumb {
+    background: #E50914;
+    border-radius: 10px;
+}
+
+.netflix-sidebar::-webkit-scrollbar-thumb:hover {
+    background: #FF3333;
+}
+
+.netflix-sidebar {
+    scrollbar-width: thin;
+    scrollbar-color: #E50914 #100005;
+}
+
 /* SIDEBAR NAVIGATION */
 .netflix-nav {
     display: flex;
