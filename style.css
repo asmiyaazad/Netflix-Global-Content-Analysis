@@ -238,6 +238,8 @@ body {
     padding: 25px 15px;
     overflow-y: auto;
     overflow-x: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
     z-index: 1200;
 
     background:
@@ -251,28 +253,8 @@ body {
     gap: 28px;
 }
 
-/* NETFLIX RED SIDEBAR SCROLLBAR */
 .netflix-sidebar::-webkit-scrollbar {
-    width: 5px;
-}
-
-.netflix-sidebar::-webkit-scrollbar-track {
-    background: #100005;
-    border-radius: 10px;
-}
-
-.netflix-sidebar::-webkit-scrollbar-thumb {
-    background: #E50914;
-    border-radius: 10px;
-}
-
-.netflix-sidebar::-webkit-scrollbar-thumb:hover {
-    background: #FF3333;
-}
-
-.netflix-sidebar {
-    scrollbar-width: thin;
-    scrollbar-color: #E50914 #100005;
+    display: none;
 }
 
 /* SIDEBAR NAVIGATION */
