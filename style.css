@@ -2125,3 +2125,13 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* HIDE SCROLLBAR VISUALLY THROUGHOUT THE DASHBOARD */
+* {
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+}
+
+*::-webkit-scrollbar {
+    display: none !important;
+}
